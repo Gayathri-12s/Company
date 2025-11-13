@@ -1,0 +1,17 @@
+
+.full_time{
+
+color:green;
+font-weight: bold;
+    
+}
+
+.part_time{
+    color: red;
+    font-weight: bold;
+}
+
+.no_data{
+    text-align: center;
+    color:rgba(59, 61, 63, 0.2)
+}

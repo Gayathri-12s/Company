@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet"type="text/css"  href="{% static 'style.css' %}">
+</head>
+<body>
+    {% if employees %}
+     <h1>Employee Details</h1>
+      {% for employee in employees %}
+          
+          <div>
+            <h4>{{employee.name}}</h4>
+            <p>Job Title: {{employee.job_title}}</p>
+            <p>Salary: {{employee.salary}}</p>
+            {% if employee.is_fulltime %}
+               <p class="full_time">Full-Time</p>
+            {% else %}
+               <p class="part_time">Part-Time</p>
+            {% endif %}
+          </div>
+
+      {% endfor %}
+
+    {% else %}
+       <p class="no_data">No employees available</p>
+
+    {% endif%}
+
+
+
+
+    
+</body>
+</html>
